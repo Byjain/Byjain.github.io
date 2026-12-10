@@ -32,7 +32,7 @@
   nav.top ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
   nav.top ul a{color:var(--muted);font-size:14px;font-weight:500}
   nav.top ul a:hover{color:var(--ink);text-decoration:none}
-  @media (max-width:760px){nav.top ul{display:none}}
+  @media (max-width:520px){nav.top ul{gap:14px}nav.top ul a{font-size:13px}}
 
   header.hero{display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center;padding:56px 0 40px}
   .hero h1{font-family:"Source Serif 4",Georgia,serif;font-size:44px;line-height:1.1;margin:0 0 8px;letter-spacing:-.01em}
@@ -87,7 +87,7 @@
   ul.awards li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:8px 0;font-size:15px}
   ul.awards .y{color:var(--faint)}
 
-  .news{max-height:420px;overflow:auto;padding-right:6px}
+  .news{max-height:520px;overflow:auto;padding-right:6px}
   .news div{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:7px 0;font-size:15px}
   .news .d{color:var(--faint);white-space:nowrap}
 
@@ -96,6 +96,13 @@
   .contact p{margin:0;color:var(--muted)}
   @media (max-width:640px){.contact{grid-template-columns:1fr}}
 
+  section.sub{border-top:0;padding-top:4px}
+  h3.sh{font-size:20px;margin:0 0 16px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  h3.sh .scholar{font-size:14px;font-weight:500}
+  .na{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .na ul.awards li,.na .news div{grid-template-columns:72px 1fr}
+  @media (max-width:760px){.na{grid-template-columns:1fr}}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.7}
   footer{padding:28px 0 48px;color:var(--faint);font-size:13px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -106,12 +113,8 @@
     <a class="brand" href="#">Bhavya Jain</a>
     <ul>
       <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#awards">Awards</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#news">News &amp; Awards</a></li>
     </ul>
   </div>
 </nav>
@@ -129,14 +132,15 @@
         <a class="btn primary" href="mailto:bhavyajain516@gmail.com">Email</a>
         <a class="btn" href="assets/Bhavya_Jain_Resume.pdf">Resume</a>
         <a class="btn" href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a>
-        <!-- <a class="btn" href="GOOGLE_SCHOLAR_URL">Google Scholar</a> -->
+        <a class="btn" href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="btn" href="https://github.com/byjain">GitHub</a>
       </div>
     </div>
     <!-- Replace the div below with: <img class="photo" src="assets/headshot.jpg" alt="Bhavya Jain"> -->
     <div class="photo" aria-label="Photo placeholder">BJ</div>
   </header>
 
-  <section>
+  <section class="sub">
     <h2>Expertise</h2>
     <div class="chips">
       <span class="chip">Battery design &amp; fabrication</span>
@@ -151,7 +155,7 @@
     </div>
   </section>
 
-  <section id="experience">
+  <section class="sub">
     <h2>Experience</h2>
     <div class="xp">
       <div class="when">Summer 2026</div>
@@ -186,8 +190,9 @@
     </div>
   </section>
 
-  <section id="projects">
-    <h2>Selected Projects</h2>
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <h3 class="sh">Selected projects</h3>
     <div class="cards">
       <div class="card">
         <span class="tag">Batteries · IoT</span>
@@ -216,8 +221,8 @@
     <p style="margin-top:18px;font-size:15px"><a href="https://drive.google.com/file/d/1Ua7AgefnAr5HDv62zVlY92EkVxSAr7sd/view?usp=sharing">Research presentation (Dec 2023) →</a></p>
   </section>
 
-  <section id="publications">
-    <h2>Publications</h2>
+  <section class="sub" id="publications">
+    <h3 class="sh">Publications <a class="scholar" href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Google Scholar →</a></h3>
     <div class="filters" role="group" aria-label="Filter publications">
       <button class="on" data-f="all">All</button>
       <button data-f="bat">Batteries</button>
@@ -290,8 +295,11 @@
     </div>
   </section>
 
-  <section id="awards">
-    <h2>Awards &amp; Fellowships</h2>
+  <section id="news">
+    <h2>News &amp; Awards</h2>
+    <div class="na">
+    <div>
+    <h3 class="sh">Awards &amp; fellowships</h3>
     <ul class="awards">
       <li><span class="y">2026</span><span><strong>1st Prize</strong>, Bridge Symposium</span></li>
       <li><span class="y">2026</span><span><strong>Best Poster Award</strong>, Battery &amp; Energy Storage Symposium, NC State</span></li>
@@ -303,10 +311,9 @@
       <li><span class="y">2023</span><span><strong>1st Prize</strong>, PSI Hackathon, NC State</span></li>
       <li><span class="y">—</span><span><strong>SIF Fellow</strong></span></li>
     </ul>
-  </section>
-
-  <section id="news">
-    <h2>News</h2>
+    </div>
+    <div>
+    <h3 class="sh">Latest news</h3>
     <div class="news">
       <div><span class="d">May 2026</span><span>Started a summer internship at Ensurge Micropower on thin-film batteries.</span></div>
       <div><span class="d">Mar 2026</span><span>Showcased zinc battery technology at START Summit, Switzerland.</span></div>
@@ -325,26 +332,17 @@
       <div><span class="d">Nov 2023</span><span>1st prize at the PSI Hackathon, NC State.</span></div>
       <div><span class="d">Sep 2023</span><span>Joined NC State as a visiting researcher.</span></div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact">
-      <div>
-        <h3>Email</h3>
-        <p><a href="mailto:bhavyajain516@gmail.com">bhavyajain516@gmail.com</a><br><a href="mailto:bjain3@ncsu.edu">bjain3@ncsu.edu</a></p>
-      </div>
-      <div>
-        <h3>Find me</h3>
-        <p><a href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a> · <a href="https://github.com/byjain">GitHub</a><br>ASSIST Center, NC State University, Raleigh, NC</p>
-      </div>
+    </div>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Bhavya Jain</div>
+  <div class="wrap foot">
+    <div><a href="mailto:bhavyajain516@gmail.com">bhavyajain516@gmail.com</a> · <a href="mailto:bjain3@ncsu.edu">bjain3@ncsu.edu</a><br>ASSIST Center, NC State University, Raleigh, NC</div>
+    <div><a href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Scholar</a> · <a href="https://github.com/byjain">GitHub</a><br>© 2026 Bhavya Jain</div>
+  </div>
 </footer>
 
 <script>
