@@ -3,107 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bhavya Jain | Batteries, Wearables &amp; AI for Materials</title>
-<meta name="claude:search" content="A personal academic and professional homepage for a PhD researcher in batteries, wearables and AI for materials. Visitors read a bio, experience, project cards, a filterable publication list, awards, news and contact details. Clean single-page layout with a sticky section menu, similar to an academic portfolio site on GitHub Pages.">
-<meta name="robots" content="index, follow">
-<meta name="description" content="Bhavya Jain, PhD student in Electrical and Computer Engineering at NC State University, working on batteries, wearable devices and AI-driven materials discovery.">
-<meta property="og:title" content="Bhavya Jain">
-<meta property="og:description" content="PhD researcher at NC State: batteries, wearables and AI for materials.">
+<title>Bhavya Jain | Battery Engineer &amp; AI for Batteries</title>
+<meta name="claude:search" content="A personal homepage for a battery engineer and PhD researcher targeting industry battery and AI roles. Visitors read a short pitch, key numbers, skills and experience, then switch a portfolio between Batteries, AI and Wearables to see highlights and papers. Clean single-page layout with a photo, sticky menu and news and awards, like a professional portfolio site on GitHub Pages.">
+<meta name="description" content="Bhavya Jain: battery engineer and PhD researcher at NC State. Battery cell R&amp;D, battery manufacturing and AI/ML for battery materials. Open to battery and battery + AI roles.">
+<meta property="og:title" content="Bhavya Jain | Battery Engineer &amp; AI for Batteries">
+<meta property="og:description" content="Battery cell R&amp;D, manufacturing and AI/ML for battery materials. PhD researcher at NC State.">
+<meta property="og:image" content="https://byjain.github.io/assets/headshot.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://byjain.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1b1f24; --muted:#5b6470; --faint:#8a929c; --line:#e6e8eb; --bg:#ffffff; --soft:#f6f7f9;
-    --accent:#c0392b; --accent-soft:#fbeeec; --link:#1a5fb4;
+    --ink:#111418; --muted:#545d68; --faint:#8a929c; --line:#e7e9ec; --bg:#fff; --soft:#f5f6f8;
+    --accent:#e31937; --accent-soft:#fdecee; --link:#1557b0; --ok:#1e7a43; --ok-soft:#e7f5ec;
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  *{box-sizing:border-box;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
   a{color:var(--link);text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
-  nav.top{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-  nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-  nav.top .brand{font-weight:700;color:var(--ink);letter-spacing:-.01em}
+  nav.top{position:sticky;top:0;background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+  nav.top .brand{font-weight:800;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
   nav.top ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
-  nav.top ul a{color:var(--muted);font-size:14px;font-weight:500}
+  nav.top ul a{color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
   nav.top ul a:hover{color:var(--ink);text-decoration:none}
   @media (max-width:520px){nav.top ul{gap:14px}nav.top ul a{font-size:13px}}
 
-  header.hero{display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center;padding:56px 0 40px}
-  .hero h1{font-family:"Source Serif 4",Georgia,serif;font-size:44px;line-height:1.1;margin:0 0 8px;letter-spacing:-.01em}
+  header.hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;align-items:center;padding:60px 0 36px}
+  .kicker{font-size:14px;font-weight:600;color:var(--accent);margin:0 0 10px}
+  .hero h1{font-size:clamp(34px,5vw,50px);line-height:1.05;margin:0 0 6px;letter-spacing:-.025em;font-weight:800}
   .hero .role{font-size:18px;color:var(--muted);margin:0 0 18px}
+  .hero .pitch{font-size:21px;line-height:1.4;font-weight:600;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
   .hero p{margin:0 0 14px}
-  .photo{width:200px;height:200px;border-radius:50%;object-fit:cover;background:linear-gradient(135deg,#e9ecef,#d5dae0);display:flex;align-items:center;justify-content:center;font-family:"Source Serif 4",serif;font-size:56px;color:#7a838e}
+  .photo{width:260px;height:260px;border-radius:24px;object-fit:cover;object-position:50% 30%;box-shadow:0 18px 40px -18px rgba(17,20,24,.45)}
   .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-  .btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;color:var(--ink);background:#fff}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;color:var(--ink);background:#fff}
   .btn:hover{border-color:var(--ink);text-decoration:none}
   .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
   .btn.primary:hover{background:#000}
-  .open{display:inline-block;margin-top:6px;padding:6px 12px;background:var(--accent-soft);color:var(--accent);border-radius:8px;font-size:14px;font-weight:500}
-  @media (max-width:760px){header.hero{grid-template-columns:1fr;gap:24px;padding-top:32px}.photo{width:140px;height:140px;font-size:40px;order:-1}.hero h1{font-size:34px}}
+  .open{display:inline-flex;align-items:center;gap:8px;margin-top:4px;padding:7px 12px;background:var(--ok-soft);color:var(--ok);border-radius:8px;font-size:14px;font-weight:600}
+  .open::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+  @media (max-width:760px){header.hero{grid-template-columns:1fr;gap:24px;padding-top:32px}.photo{width:160px;height:160px;border-radius:20px;order:-1}}
 
-  section{padding:36px 0;border-top:1px solid var(--line)}
-  h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--faint);margin:0 0 22px;font-weight:600}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;margin:8px 0 40px}
+  .stats div{padding:18px 20px;border-left:1px solid var(--line)}
+  .stats div:first-child{border-left:0}
+  .stats b{display:block;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  .stats span{font-size:14px;color:var(--muted)}
+  @media (max-width:640px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
 
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{padding:5px 12px;border-radius:999px;background:var(--soft);font-size:14px;color:var(--ink)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  section.sub{border-top:0;padding-top:0}
+  h2{font-size:28px;letter-spacing:-.02em;margin:0 0 24px;font-weight:800}
+  h3.sh{font-size:18px;margin:0 0 16px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  h3.sh a{font-size:14px;font-weight:500}
 
-  .xp{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;margin-bottom:22px}
+  .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:36px}
+  .skill{background:var(--soft);border-radius:14px;padding:18px 20px}
+  .skill h4{margin:0 0 10px;font-size:15px}
+  .skill ul{margin:0;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+  .skill li{padding:3px 0}
+  @media (max-width:760px){.skills{grid-template-columns:1fr}}
+
+  .xp{display:grid;grid-template-columns:140px minmax(0,1fr);gap:6px 24px;margin-bottom:22px}
   .xp .when{color:var(--faint);font-size:14px;padding-top:2px}
-  .xp h3{margin:0;font-size:17px}
+  .xp h4{margin:0;font-size:17px}
   .xp .org{color:var(--muted);font-size:15px}
   .xp p{margin:6px 0 0;font-size:15px}
   @media (max-width:640px){.xp{grid-template-columns:1fr}}
 
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
-  .card h3{margin:0 0 6px;font-size:16px}
-  .card p{margin:0 0 10px;font-size:15px;color:var(--muted)}
-  .card .tag{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;display:block}
-  .card .more a{font-size:14px;font-weight:500;margin-right:14px}
-  @media (max-width:640px){.cards{grid-template-columns:1fr}}
+  .tabs{display:flex;gap:6px;padding:5px;background:var(--soft);border-radius:999px;width:max-content;max-width:100%;overflow-x:auto;margin-bottom:24px}
+  .tabs button{font:inherit;font-size:15px;font-weight:600;padding:9px 20px;border-radius:999px;border:0;background:transparent;cursor:pointer;color:var(--muted);white-space:nowrap;min-height:44px}
+  .tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+  .tabs button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+  .lede{font-size:18px;margin:0 0 20px;max-width:70ch}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:32px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .card h4{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;font-size:14.5px;color:var(--muted)}
+  @media (max-width:760px){.cards{grid-template-columns:1fr}}
 
-  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-  .filters button{font:inherit;font-size:14px;padding:5px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--muted)}
-  .filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .pub{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .pub{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
   .pub:last-child{border-bottom:0}
-  .pub .n{color:var(--faint);font-size:14px;padding-top:2px}
-  .pub .t{font-weight:600;font-size:16px}
-  .pub .v{color:var(--muted);font-size:15px}
-  .pub .v em{font-style:italic}
-  .badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-left:6px;vertical-align:1px}
-  .badge.acc{background:#e7f5ec;color:#1e7a43}
-  .badge.rev{background:#fff4e0;color:#9a6200}
-  .pub .l a{font-size:14px;font-weight:500;margin-right:12px}
-  .pub.hide{display:none}
+  .pub .y{color:var(--faint);font-size:14px;padding-top:2px}
+  .pub .t{font-weight:600;font-size:16px;line-height:1.4}
+  .pub .a{color:var(--muted);font-size:14px;margin-top:3px}
+  .pub .a b{color:var(--ink)}
+  .pub .v{font-size:14px;color:var(--muted)}
+  .pub .v i{color:var(--ink)}
+  .badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-left:6px;background:#fff4e0;color:#9a6200}
 
-  ul.awards{list-style:none;padding:0;margin:0}
-  ul.awards li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:8px 0;font-size:15px}
-  ul.awards .y{color:var(--faint)}
-
-  .news{max-height:520px;overflow:auto;padding-right:6px}
-  .news div{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:7px 0;font-size:15px}
-  .news .d{color:var(--faint);white-space:nowrap}
-
-  .contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;font-size:15px}
-  .contact h3{font-size:15px;margin:0 0 6px}
-  .contact p{margin:0;color:var(--muted)}
-  @media (max-width:640px){.contact{grid-template-columns:1fr}}
-
-  section.sub{border-top:0;padding-top:4px}
-  h3.sh{font-size:20px;margin:0 0 16px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-  h3.sh .scholar{font-size:14px;font-weight:500}
   .na{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-  .na ul.awards li,.na .news div{grid-template-columns:72px 1fr}
+  ul.awards{list-style:none;padding:0;margin:0}
+  ul.awards li,.news div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:7px 0;font-size:15px}
+  ul.awards .y,.news .d{color:var(--faint);white-space:nowrap}
+  .news{max-height:520px;overflow:auto;padding-right:6px}
   @media (max-width:760px){.na{grid-template-columns:1fr}}
+
+  footer{padding:28px 0 48px;color:var(--faint);font-size:14px;border-top:1px solid var(--line)}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.7}
-  footer{padding:28px 0 48px;color:var(--faint);font-size:13px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -123,60 +127,82 @@
 
   <header class="hero" id="about">
     <div>
+      <p class="kicker">Battery engineer · AI for batteries</p>
       <h1>Bhavya Jain</h1>
       <p class="role">PhD Researcher, Electrical &amp; Computer Engineering · NC State University</p>
-      <p>I build energy storage and wearable technologies, from <strong>zinc and moisture-activated batteries</strong> to <strong>self-powered wearable sensors</strong>, and use <strong>AI</strong> to speed up how new materials and devices are discovered and made.</p>
-      <p>I work in the Bandodkar Research Group at the NSF ASSIST Center. Outside the lab, I focus on taking technology to market: I went through NSF I-Corps customer discovery, trained in industrial battery manufacturing, and am an NC State Innovation &amp; Entrepreneurship Ambassador and SIF Fellow.</p>
-      <span class="open">Open to industry roles and summer 2027 internships in energy storage, wearables and hardware R&amp;D</span>
+      <p class="pitch">I build batteries from material to working device, and use AI to find better materials and make cells faster.</p>
+      <p>My work spans battery cell R&amp;D, thin-film batteries from an industry internship, hands-on industrial cell manufacturing training, and AI/ML for battery materials discovery and manufacturing. I also bring a customer-discovery mindset from NSF I-Corps.</p>
+      <span class="open">Open to battery and battery + AI roles: full-time and summer 2027 internships</span>
       <div class="links">
-        <a class="btn primary" href="mailto:bhavyajain516@gmail.com">Email</a>
-        <a class="btn" href="assets/Bhavya_Jain_Resume.pdf">Resume</a>
+        <a class="btn primary" href="mailto:bhavyajain516@gmail.com">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a>
         <a class="btn" href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Google Scholar</a>
         <a class="btn" href="https://github.com/byjain">GitHub</a>
       </div>
     </div>
-    <!-- Replace the div below with: <img class="photo" src="assets/headshot.jpg" alt="Bhavya Jain"> -->
-    <div class="photo" aria-label="Photo placeholder">BJ</div>
+    <img class="photo" src="assets/headshot.jpg" alt="Bhavya Jain" width="260" height="260">
   </header>
 
-  <section class="sub">
-    <h2>Expertise</h2>
-    <div class="chips">
-      <span class="chip">Battery design &amp; fabrication</span>
-      <span class="chip">Zinc batteries</span>
-      <span class="chip">Thin-film batteries</span>
-      <span class="chip">Wearable &amp; flexible sensors</span>
-      <span class="chip">Bioelectronics</span>
-      <span class="chip">3D printing</span>
-      <span class="chip">AI for materials discovery</span>
-      <span class="chip">Battery manufacturing</span>
-      <span class="chip">Customer discovery &amp; commercialization</span>
-    </div>
-  </section>
+  <div class="stats">
+    <div><b>10</b><span>peer-reviewed papers</span></div>
+    <div><b>2</b><span><i>Science Advances</i> papers</span></div>
+    <div><b>4</b><span>first-place wins</span></div>
+    <div><b>1</b><span>industry battery R&amp;D internship</span></div>
+  </div>
 
   <section class="sub">
-    <h2>Experience</h2>
+    <h2>What I bring</h2>
+    <div class="skills">
+      <div class="skill">
+        <h4>Batteries</h4>
+        <ul>
+          <li>Battery cell design &amp; fabrication</li>
+          <li>Thin-film batteries</li>
+          <li>Electrochemical testing</li>
+          <li>Industrial cell manufacturing</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>AI &amp; data</h4>
+        <ul>
+          <li>AI/ML for materials discovery</li>
+          <li>AI-accelerated manufacturing</li>
+          <li>AI-powered sensing</li>
+          <li>AI for Science (Berkeley Lab)</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>Devices &amp; hardware</h4>
+        <ul>
+          <li>Wearable &amp; flexible sensors</li>
+          <li>Low-power IoT power sources</li>
+          <li>3D printing &amp; prototyping</li>
+          <li>Device integration &amp; testing</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sh">Experience</h3>
     <div class="xp">
       <div class="when">Summer 2026</div>
       <div>
-        <h3>Battery R&amp;D Intern</h3>
+        <h4>Battery R&amp;D Intern</h4>
         <div class="org">Ensurge Micropower</div>
-        <p>Worked on thin-film battery technology.</p>
+        <p>Thin-film battery technology in an industry R&amp;D setting.</p>
       </div>
     </div>
     <div class="xp">
       <div class="when">2024 – present</div>
       <div>
-        <h3>PhD Researcher</h3>
+        <h4>PhD Researcher</h4>
         <div class="org">NC State University · Bandodkar Research Group, NSF ASSIST Center</div>
-        <p>Zinc batteries, moisture-activated batteries for IoT, and water-powered, electronics-free wound dressings (<em>Science Advances</em> 2024).</p>
+        <p>Design, build and test battery cells and power sources for wearable and IoT devices; AI-driven battery materials discovery. Co-author of two <i>Science Advances</i> papers.</p>
       </div>
     </div>
     <div class="xp">
       <div class="when">2023 – 2024</div>
       <div>
-        <h3>Visiting Researcher</h3>
+        <h4>Visiting Researcher</h4>
         <div class="org">NC State University</div>
         <p>3D-printed carbon-nanotube tactile sensors and wearable pressure-sensing patches.</p>
       </div>
@@ -184,155 +210,64 @@
     <div class="xp">
       <div class="when">Training</div>
       <div>
-        <h3>Programs &amp; certifications</h3>
-        <p>Industrial battery manufacturing training, Battery Innovation Center, Indiana (2025) · AI for Science Summer School, Berkeley Lab (2025)</p>
+        <h4>Industry &amp; technical programs</h4>
+        <p>Industrial battery manufacturing, Battery Innovation Center, Indiana (2025) · AI for Science Summer School, Berkeley Lab (2025) · NSF I-Corps customer discovery (2025)</p>
       </div>
     </div>
   </section>
 
   <section id="portfolio">
     <h2>Portfolio</h2>
-    <h3 class="sh">Selected projects</h3>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">Batteries · IoT</span>
-        <h3>Moisture-activated batteries</h3>
-        <p>Batteries that switch on when they meet moisture, powering low-power IoT devices. Accepted in <em>Science Advances</em>.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Bioelectronics</span>
-        <h3>E-stim bandage for wound healing</h3>
-        <p>A water-powered, electronics-free dressing that delivers electrical stimulation to speed up healing.</p>
-        <div class="more"><a href="https://www.science.org/doi/full/10.1126/sciadv.ado7538">Paper</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Wearables</span>
-        <h3>Wearable pressure-sensing patch</h3>
-        <p>3D-printed, CNT-reinforced PDMS tactile sensors for flexible, skin-mounted sensing.</p>
-        <div class="more"><a href="https://doi.org/10.1149/2754-2726/ad54d3">Paper</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Communications</span>
-        <h3>Diffusive nano-communication</h3>
-        <p>How molecular communication systems behave under different signaling waveforms.</p>
-        <div class="more"><a href="https://link.springer.com/article/10.1007/s11277-024-11496-3">Paper</a><a href="https://drive.google.com/file/d/1q0lo-2Oju0FmLHysUwYZoZuCyMiY5Krb/view?usp=sharing">Slides</a></div>
-      </div>
+    <div class="tabs" role="tablist" aria-label="Portfolio area">
+      <button role="tab" data-c="bat" class="on" aria-selected="true">Batteries</button>
+      <button role="tab" data-c="ai" aria-selected="false">AI</button>
+      <button role="tab" data-c="wear" aria-selected="false">Wearables</button>
+      <button role="tab" data-c="all" aria-selected="false">All papers</button>
     </div>
-    <p style="margin-top:18px;font-size:15px"><a href="https://drive.google.com/file/d/1Ua7AgefnAr5HDv62zVlY92EkVxSAr7sd/view?usp=sharing">Research presentation (Dec 2023) →</a></p>
-  </section>
-
-  <section class="sub" id="publications">
-    <h3 class="sh">Publications <a class="scholar" href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Google Scholar →</a></h3>
-    <div class="filters" role="group" aria-label="Filter publications">
-      <button class="on" data-f="all">All</button>
-      <button data-f="bat">Batteries</button>
-      <button data-f="wear">Wearables &amp; Sensing</button>
-      <button data-f="ai">AI &amp; Materials</button>
-      <button data-f="comm">Communications</button>
-    </div>
-
-    <div class="pub" data-t="bat">
-      <div class="n">[11]</div>
-      <div><div class="t">Biodegradable and bioresorbable rechargeable batteries (review)</div>
-      <div class="v"><em>Materials Horizons</em> <span class="badge acc">Accepted</span></div></div>
-    </div>
-    <div class="pub" data-t="ai bat">
-      <div class="n">[10]</div>
-      <div><div class="t">MXenes from fundamentals to market: synthesis and AI-accelerated manufacturing (review)</div>
-      <div class="v"><em>Advanced Engineering Materials</em> <span class="badge acc">Accepted</span></div></div>
-    </div>
-    <div class="pub" data-t="bat">
-      <div class="n">[9]</div>
-      <div><div class="t">Moisture-activated batteries for IoT devices</div>
-      <div class="v"><em>Science Advances</em> <span class="badge acc">Accepted</span></div></div>
-    </div>
-    <div class="pub" data-t="wear bat">
-      <div class="n">[8]</div>
-      <div><div class="t">Self-sustained sensors (review)</div>
-      <div class="v"><em>Nature Reviews Electrical Engineering</em> <span class="badge rev">Under review</span></div></div>
-    </div>
-    <div class="pub" data-t="wear bat">
-      <div class="n">[7]</div>
-      <div><div class="t">Water-powered, electronics-free dressings that electrically stimulate wounds for rapid wound closure</div>
-      <div class="v"><em>Science Advances</em>, 2024</div>
-      <div class="l"><a href="https://www.science.org/doi/full/10.1126/sciadv.ado7538">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="comm">
-      <div class="n">[6]</div>
-      <div><div class="t">Molecular communication under different signaling waveforms</div>
-      <div class="v"><em>Wireless Personal Communications</em>, 2024</div>
-      <div class="l"><a href="https://link.springer.com/article/10.1007/s11277-024-11496-3">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="wear">
-      <div class="n">[5]</div>
-      <div><div class="t">3D-printed CNT-reinforced PDMS flexible tactile sensors</div>
-      <div class="v"><em>ECS Sensors Plus</em>, 2024</div>
-      <div class="l"><a href="https://doi.org/10.1149/2754-2726/ad54d3">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="wear">
-      <div class="n">[4]</div>
-      <div><div class="t">Technologies for non-invasive physiological sensing (review)</div>
-      <div class="v"><em>Biosensors and Bioelectronics: X</em>, 2023</div>
-      <div class="l"><a href="https://doi.org/10.1016/j.biosx.2023.100420">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="comm">
-      <div class="n">[3]</div>
-      <div><div class="t">Secrecy outage probability of NOMA networks</div>
-      <div class="v">IEEE DICCT, 2023</div>
-      <div class="l"><a href="https://ieeexplore.ieee.org/document/10110247">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="ai">
-      <div class="n">[2]</div>
-      <div><div class="t">CNT functionalization and UHMWPE composites</div>
-      <div class="v">AMPCO 2022, Springer</div>
-      <div class="l"><a href="https://link.springer.com/chapter/10.1007/978-981-99-1971-0_27">Paper</a></div></div>
-    </div>
-    <div class="pub" data-t="comm">
-      <div class="n">[1]</div>
-      <div><div class="t">Molecular signaling under different transmitting waveforms</div>
-      <div class="v">IEEE ICAC, 2022</div>
-      <div class="l"><a href="https://ieeexplore.ieee.org/document/9911151">Paper</a></div></div>
-    </div>
+    <p class="lede" id="lede"></p>
+    <div class="cards" id="cards"></div>
+    <h3 class="sh"><span id="ptitle">Papers</span> <a href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Full list on Google Scholar →</a></h3>
+    <div id="pubs"></div>
   </section>
 
   <section id="news">
     <h2>News &amp; Awards</h2>
     <div class="na">
-    <div>
-    <h3 class="sh">Awards &amp; fellowships</h3>
-    <ul class="awards">
-      <li><span class="y">2026</span><span><strong>1st Prize</strong>, Bridge Symposium</span></li>
-      <li><span class="y">2026</span><span><strong>Best Poster Award</strong>, Battery &amp; Energy Storage Symposium, NC State</span></li>
-      <li><span class="y">2025</span><span><strong>NSF I-Corps</strong>, regional cohort</span></li>
-      <li><span class="y">2025</span><span><strong>3rd Prize</strong>, Startup Summit, Mississippi State University</span></li>
-      <li><span class="y">2025</span><span><strong>1st Prize</strong>, Catalyze Commercialisation Conference, North Carolina</span></li>
-      <li><span class="y">2025</span><span><strong>Ambassador</strong>, NC State Innovation &amp; Entrepreneurship</span></li>
-      <li><span class="y">2024</span><span><strong>1st Prize</strong>, PSI Hackathon, NC State (second win)</span></li>
-      <li><span class="y">2023</span><span><strong>1st Prize</strong>, PSI Hackathon, NC State</span></li>
-      <li><span class="y">—</span><span><strong>SIF Fellow</strong></span></li>
-    </ul>
-    </div>
-    <div>
-    <h3 class="sh">Latest news</h3>
-    <div class="news">
-      <div><span class="d">May 2026</span><span>Started a summer internship at Ensurge Micropower on thin-film batteries.</span></div>
-      <div><span class="d">Mar 2026</span><span>Showcased zinc battery technology at START Summit, Switzerland.</span></div>
-      <div><span class="d">Mar 2026</span><span>Won 1st prize at the Bridge Symposium.</span></div>
-      <div><span class="d">Jan 2026</span><span>Best poster award at the Battery &amp; Energy Storage Symposium, NC State.</span></div>
-      <div><span class="d">Nov 2025</span><span>Completed industrial battery manufacturing training at the Battery Innovation Center, Indiana.</span></div>
-      <div><span class="d">Sep 2025</span><span>Selected for regional NSF I-Corps customer discovery.</span></div>
-      <div><span class="d">Aug 2025</span><span>Named an NC State Innovation &amp; Entrepreneurship Ambassador.</span></div>
-      <div><span class="d">Jul 2025</span><span>Attended the AI for Science Summer School at Berkeley Lab.</span></div>
-      <div><span class="d">Apr 2025</span><span>3rd prize at the Startup Summit, Mississippi State University.</span></div>
-      <div><span class="d">Feb 2025</span><span>1st prize at the Catalyze Commercialisation Conference.</span></div>
-      <div><span class="d">Nov 2024</span><span>1st prize at the PSI Hackathon, for the second time.</span></div>
-      <div><span class="d">Sep 2024</span><span>Oral presentation at an AIChE workshop in Los Angeles.</span></div>
-      <div><span class="d">Aug 2024</span><span>Water-powered wound dressing paper published in <em>Science Advances</em>.</span></div>
-      <div><span class="d">May 2024</span><span>Started PhD in Electrical &amp; Computer Engineering at NC State.</span></div>
-      <div><span class="d">Nov 2023</span><span>1st prize at the PSI Hackathon, NC State.</span></div>
-      <div><span class="d">Sep 2023</span><span>Joined NC State as a visiting researcher.</span></div>
-    </div>
-    </div>
+      <div>
+        <h3 class="sh">Awards &amp; fellowships</h3>
+        <ul class="awards">
+          <li><span class="y">2026</span><span><strong>1st Prize</strong>, Bridge Symposium</span></li>
+          <li><span class="y">2026</span><span><strong>Best Poster Award</strong>, Battery &amp; Energy Storage Symposium, NC State</span></li>
+          <li><span class="y">2025</span><span><strong>NSF I-Corps</strong>, regional cohort</span></li>
+          <li><span class="y">2025</span><span><strong>1st Prize</strong>, Catalyze Commercialisation Conference, North Carolina</span></li>
+          <li><span class="y">2025</span><span><strong>3rd Prize</strong>, Startup Summit, Mississippi State University</span></li>
+          <li><span class="y">2025</span><span><strong>Ambassador</strong>, NC State Innovation &amp; Entrepreneurship</span></li>
+          <li><span class="y">2024</span><span><strong>1st Prize</strong>, PSI Hackathon, NC State (second win)</span></li>
+          <li><span class="y">2023</span><span><strong>1st Prize</strong>, PSI Hackathon, NC State</span></li>
+          <li><span class="y">—</span><span><strong>SIF Fellow</strong></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sh">Latest news</h3>
+        <div class="news">
+          <div><span class="d">May 2026</span><span>Started a battery R&amp;D internship at Ensurge Micropower on thin-film batteries.</span></div>
+          <div><span class="d">Mar 2026</span><span>Showcased our battery technology at START Summit, Switzerland.</span></div>
+          <div><span class="d">Mar 2026</span><span>Won 1st prize at the Bridge Symposium.</span></div>
+          <div><span class="d">Jan 2026</span><span>Best poster award at the Battery &amp; Energy Storage Symposium, NC State.</span></div>
+          <div><span class="d">Nov 2025</span><span>Completed industrial battery manufacturing training at the Battery Innovation Center, Indiana.</span></div>
+          <div><span class="d">Sep 2025</span><span>Selected for regional NSF I-Corps customer discovery.</span></div>
+          <div><span class="d">Aug 2025</span><span>Named an NC State Innovation &amp; Entrepreneurship Ambassador.</span></div>
+          <div><span class="d">Jul 2025</span><span>Attended the AI for Science Summer School at Berkeley Lab.</span></div>
+          <div><span class="d">Apr 2025</span><span>3rd prize at the Startup Summit, Mississippi State University.</span></div>
+          <div><span class="d">Feb 2025</span><span>1st prize at the Catalyze Commercialisation Conference.</span></div>
+          <div><span class="d">Nov 2024</span><span>1st prize at the PSI Hackathon, for the second time.</span></div>
+          <div><span class="d">Sep 2024</span><span>Oral presentation at an AIChE workshop in Los Angeles.</span></div>
+          <div><span class="d">Aug 2024</span><span>Paper on battery-powered wound dressings published in <i>Science Advances</i>.</span></div>
+          <div><span class="d">May 2024</span><span>Started PhD in Electrical &amp; Computer Engineering at NC State.</span></div>
+          <div><span class="d">Nov 2023</span><span>1st prize at the PSI Hackathon, NC State.</span></div>
+          <div><span class="d">Sep 2023</span><span>Joined NC State as a visiting researcher.</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -340,22 +275,89 @@
 
 <footer>
   <div class="wrap foot">
-    <div><a href="mailto:bhavyajain516@gmail.com">bhavyajain516@gmail.com</a> · <a href="mailto:bjain3@ncsu.edu">bjain3@ncsu.edu</a><br>ASSIST Center, NC State University, Raleigh, NC</div>
+    <div><a href="mailto:bhavyajain516@gmail.com">bhavyajain516@gmail.com</a> · <a href="mailto:bjain3@ncsu.edu">bjain3@ncsu.edu</a><br>NC State University, Raleigh, NC</div>
     <div><a href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Scholar</a> · <a href="https://github.com/byjain">GitHub</a><br>© 2026 Bhavya Jain</div>
   </div>
 </footer>
 
 <script>
-  document.querySelectorAll('.filters button').forEach(b => {
-    b.addEventListener('click', () => {
-      document.querySelectorAll('.filters button').forEach(x => x.classList.remove('on'));
-      b.classList.add('on');
-      const f = b.dataset.f;
-      document.querySelectorAll('.pub').forEach(p => {
-        p.classList.toggle('hide', f !== 'all' && !p.dataset.t.split(' ').includes(f));
-      });
+{
+  const areas = {
+    bat: {
+      name: 'Batteries',
+      lede: 'Battery cells and power sources, from materials and chemistry to fabrication, testing and manufacturing.',
+      cards: [
+        ['Industry battery R&D', 'Thin-film battery work as an R&D intern at Ensurge Micropower (2026).'],
+        ['Cell manufacturing', 'Hands-on industrial battery manufacturing training at the Battery Innovation Center (2025).'],
+        ['High-impact battery papers', 'Battery-powered devices published in Science Advances (2024, 2026), plus a battery chemistries review in Materials Horizons.']
+      ]
+    },
+    ai: {
+      name: 'AI',
+      lede: 'Using AI and machine learning to discover battery materials faster and speed up how they are made.',
+      cards: [
+        ['AI-driven materials discovery', 'Materials Horizons (2026) review of battery chemistries and AI-driven material discovery.'],
+        ['AI-accelerated manufacturing', 'Advanced Engineering Materials (2026) review on MXenes, from synthesis to market, and AI-accelerated innovation.'],
+        ['AI for Science', 'Selected for the AI for Science Summer School at Lawrence Berkeley National Laboratory (2025).']
+      ]
+    },
+    wear: {
+      name: 'Wearables',
+      lede: 'Skin-mounted sensors and self-powered wearable devices, where the power source and the electronics are designed together.',
+      cards: [
+        ['Battery-powered wound dressing', 'Electronics-free dressing that stimulates wounds for faster closure (Science Advances, 2024).'],
+        ['3D-printed tactile sensors', 'Flexible CNT-reinforced PDMS pressure sensors made by 3D printing (ECS Sensors Plus, 2024).'],
+        ['Physiological sensing', 'Review of non-invasive physiological sensing technologies (Biosensors and Bioelectronics: X, 2024).']
+      ]
+    },
+    all: { name: 'All', lede: 'Every paper, newest first.', cards: [] }
+  };
+
+  const pubs = [
+    {y:2026, c:['bat','ai'], t:'Biodegradable and bioresorbable rechargeable batteries: chemistries, AI-driven material discovery, and emerging applications', a:'<b>B. Jain</b>, A. J. Bandodkar', v:'Materials Horizons', u:'https://doi.org/10.1039/d6mh01006g'},
+    {y:2026, c:['ai','bat'], t:'MXenes From Fundamentals to Market: Structural Characteristics, Emerging Synthesis Routes, Applications, and AI-Accelerated Innovations', a:'V. Jain, <b>B. Jain</b>, A. Kalkal, S. Sampat, V. Jain', v:'Advanced Engineering Materials', u:'https://doi.org/10.1002/adem.71151'},
+    {y:2026, c:['bat'], t:'Safe, high-performance, moisture-activated batteries for powering next-generation Internet-of-Things devices', a:'R. Kaveti, A. Bhardwaj, P. Liu, A. B. Hashkavayi, <b>B. Jain</b>, et al., A. J. Bandodkar', v:'Science Advances', u:'https://doi.org/10.1126/sciadv.aee2065'},
+    {y:2026, c:['bat','wear'], t:'Self-sustained sensors (review)', a:'', v:'Nature Reviews Electrical Engineering', s:'Under review'},
+    {y:2024, c:['wear','bat'], t:'Water-powered, electronics-free dressings that electrically stimulate wounds for rapid wound closure', a:'R. Kaveti, M. A. Jakus, H. Chen, <b>B. Jain</b>, et al., A. J. Bandodkar', v:'Science Advances 10(32)', u:'https://doi.org/10.1126/sciadv.ado7538'},
+    {y:2024, c:['wear'], t:'3D Printed Carbon Nanotubes Reinforced Polydimethylsiloxane Flexible Sensors for Tactile Sensing', a:'<b>B. Jain</b>, K. Phand, V. Jain, I. Lahiri, D. Lahiri', v:'ECS Sensors Plus', u:'https://doi.org/10.1149/2754-2726/ad54d3'},
+    {y:2024, c:['wear'], t:'Technologies for non-invasive physiological sensing: Status, challenges, and future horizons', a:'Y. Yu, <b>B. Jain</b>, G. Anand, M. Heidarian, A. Lowe, A. Kalra', v:'Biosensors and Bioelectronics: X 16', u:'https://doi.org/10.1016/j.biosx.2023.100420'},
+    {y:2024, c:[], t:'Molecular Communication Under Different Signaling Waveforms and Biological Deployments', a:'<b>B. Jain</b>, D. Yadav, S. P. Singh, A. Kumar, A. K. Kushwaha', v:'Wireless Personal Communications 138', u:'https://doi.org/10.1007/s11277-024-11496-3'},
+    {y:2023, c:[], t:'Secrecy Outage Probability of NOMA Network under Amplify and Forward Scheme', a:'<b>B. Jain</b>, et al.', v:'IEEE DICCT', u:'https://doi.org/10.1109/dicct56244.2023.10110247'},
+    {y:2023, c:[], t:'Effect of Functionalization of Carbon Nanotubes on Mechanical Behavior of Ultra High Molecular Weight Polyethylene Matrix Composite', a:'K. Phand, <b>B. Jain</b>, D. Lahiri', v:'Springer Proceedings in Physics (AMPCO)', u:'https://doi.org/10.1007/978-981-99-1971-0_27'},
+    {y:2022, c:[], t:'Molecular Signaling under Different Transmitting Waveform for Applied Deployments', a:'<b>B. Jain</b>, A. Singh, A. Kumar, P. Yadav, S. P. Singh', v:'IEEE ICAC', u:'https://doi.org/10.1109/icac55051.2022.9911151'}
+  ];
+
+  const lede = document.getElementById('lede');
+  const cards = document.getElementById('cards');
+  const list = document.getElementById('pubs');
+  const ptitle = document.getElementById('ptitle');
+
+  function show(c) {
+    const area = areas[c];
+    lede.textContent = area.lede;
+    cards.style.display = area.cards.length ? '' : 'none';
+    cards.innerHTML = area.cards.map(([h, p]) => `<div class="card"><h4>${h}</h4><p>${p}</p></div>`).join('');
+    const items = pubs.filter(p => c === 'all' || p.c.includes(c));
+    ptitle.textContent = c === 'all' ? `All papers (${items.length})` : `${area.name} papers (${items.length})`;
+    list.innerHTML = items.map(p => `
+      <div class="pub">
+        <div class="y">${p.y}</div>
+        <div>
+          <div class="t">${p.u ? `<a href="${p.u}">${p.t}</a>` : p.t}</div>
+          ${p.a ? `<div class="a">${p.a}</div>` : ''}
+          <div class="v"><i>${p.v}</i>${p.s ? `<span class="badge">${p.s}</span>` : ''}</div>
+        </div>
+      </div>`).join('');
+    document.querySelectorAll('.tabs button').forEach(b => {
+      const on = b.dataset.c === c;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on);
     });
-  });
+  }
+
+  document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => show(b.dataset.c)));
+  show('bat');
+}
 </script>
 </body>
 </html>
