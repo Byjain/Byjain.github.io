@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bhavya Jain | Battery Engineer &amp; AI for Batteries</title>
 <meta name="claude:search" content="A personal homepage for a battery engineer and PhD researcher targeting industry battery and AI roles. Visitors read a short pitch, key numbers, skills and experience, then switch a portfolio between Batteries, AI and Wearables to see highlights and papers. Clean single-page layout with a photo, sticky menu and news and awards, like a professional portfolio site on GitHub Pages.">
-<meta name="description" content="Bhavya Jain: battery engineer and PhD researcher at NC State. Battery cell R&amp;D, battery manufacturing and AI/ML for battery materials. Open to battery and battery + AI roles.">
+<meta name="description" content="Bhavya Jain: battery engineer and PhD researcher at NC State. Battery cell R&amp;D, battery manufacturing and AI/ML for battery materials. Seeking summer 2027 internships in battery and battery + AI roles.">
 <meta property="og:title" content="Bhavya Jain | Battery Engineer &amp; AI for Batteries">
-<meta property="og:description" content="Battery cell R&amp;D, manufacturing and AI/ML for battery materials. PhD researcher at NC State.">
+<meta property="og:description" content="Battery cell R&amp;D, manufacturing and AI/ML for battery life prediction and materials. PhD researcher at NC State.">
 <meta property="og:image" content="https://byjain.github.io/assets/headshot.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://byjain.github.io/">
@@ -131,8 +131,8 @@
       <h1>Bhavya Jain</h1>
       <p class="role">PhD Researcher, Electrical &amp; Computer Engineering · NC State University</p>
       <p class="pitch">I build batteries from material to working device, and use AI to find better materials and make cells faster.</p>
-      <p>My work spans battery cell R&amp;D, thin-film batteries from an industry internship, hands-on industrial cell manufacturing training, and AI/ML for battery materials discovery and manufacturing. I also bring a customer-discovery mindset from NSF I-Corps.</p>
-      <span class="open">Open to battery and battery + AI roles: full-time and summer 2027 internships</span>
+      <p>My work spans battery cell R&amp;D, thin-film batteries from an industry internship, hands-on industrial cell manufacturing training, and AI/ML for battery life prediction and materials discovery. I also bring a customer-discovery mindset from NSF I-Corps.</p>
+      <span class="open">Seeking summer 2027 internships in battery and battery + AI roles</span>
       <div class="links">
         <a class="btn primary" href="mailto:bhavyajain516@gmail.com">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/-jain-bhavya/">LinkedIn</a>
@@ -144,7 +144,7 @@
   </header>
 
   <div class="stats">
-    <div><b>10</b><span>peer-reviewed papers</span></div>
+    <div><b>9</b><span>peer-reviewed papers</span></div>
     <div><b>2</b><span><i>Science Advances</i> papers</span></div>
     <div><b>4</b><span>first-place wins</span></div>
     <div><b>1</b><span>industry battery R&amp;D internship</span></div>
@@ -165,10 +165,10 @@
       <div class="skill">
         <h4>AI &amp; data</h4>
         <ul>
+          <li>Battery life (RUL) prediction</li>
+          <li>Time-series transformers</li>
           <li>AI/ML for materials discovery</li>
-          <li>AI-accelerated manufacturing</li>
-          <li>AI-powered sensing</li>
-          <li>AI for Science (Berkeley Lab)</li>
+          <li>Deep &amp; transfer learning</li>
         </ul>
       </div>
       <div class="skill">
@@ -294,11 +294,11 @@
     },
     ai: {
       name: 'AI',
-      lede: 'Using AI and machine learning to discover battery materials faster and speed up how they are made.',
+      lede: 'Machine learning for batteries: predicting how long a cell will last, and finding better battery materials faster.',
       cards: [
+        ['Battery life prediction', 'Foundation time-series transformers that estimate the remaining useful life of lithium-ion batteries.'],
         ['AI-driven materials discovery', 'Materials Horizons (2026) review of battery chemistries and AI-driven material discovery.'],
-        ['AI-accelerated manufacturing', 'Advanced Engineering Materials (2026) review on MXenes, from synthesis to market, and AI-accelerated innovation.'],
-        ['AI for Science', 'Selected for the AI for Science Summer School at Lawrence Berkeley National Laboratory (2025).']
+        ['Applied deep learning', 'Transfer-learning image classifier with a pretrained CNN, plus the AI for Science Summer School at Berkeley Lab (2025).']
       ]
     },
     wear: {
@@ -314,8 +314,8 @@
   };
 
   const pubs = [
+    {y:'', c:['ai','bat'], t:'Foundation Time-Series Transformers for Lithium-Ion Battery Remaining Useful Life Estimation', a:'<b>B. Jain</b>, et al.', v:'Google Scholar', u:'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bto-dFUAAAAJ&citation_for_view=bto-dFUAAAAJ:hqOjcs7Dif8C'},
     {y:2026, c:['bat','ai'], t:'Biodegradable and bioresorbable rechargeable batteries: chemistries, AI-driven material discovery, and emerging applications', a:'<b>B. Jain</b>, A. J. Bandodkar', v:'Materials Horizons', u:'https://doi.org/10.1039/d6mh01006g'},
-    {y:2026, c:['ai','bat'], t:'MXenes From Fundamentals to Market: Structural Characteristics, Emerging Synthesis Routes, Applications, and AI-Accelerated Innovations', a:'V. Jain, <b>B. Jain</b>, A. Kalkal, S. Sampat, V. Jain', v:'Advanced Engineering Materials', u:'https://doi.org/10.1002/adem.71151'},
     {y:2026, c:['bat'], t:'Safe, high-performance, moisture-activated batteries for powering next-generation Internet-of-Things devices', a:'R. Kaveti, A. Bhardwaj, P. Liu, A. B. Hashkavayi, <b>B. Jain</b>, et al., A. J. Bandodkar', v:'Science Advances', u:'https://doi.org/10.1126/sciadv.aee2065'},
     {y:2026, c:['bat','wear'], t:'Self-sustained sensors (review)', a:'', v:'Nature Reviews Electrical Engineering', s:'Under review'},
     {y:2024, c:['wear','bat'], t:'Water-powered, electronics-free dressings that electrically stimulate wounds for rapid wound closure', a:'R. Kaveti, M. A. Jakus, H. Chen, <b>B. Jain</b>, et al., A. J. Bandodkar', v:'Science Advances 10(32)', u:'https://doi.org/10.1126/sciadv.ado7538'},
@@ -324,6 +324,7 @@
     {y:2024, c:[], t:'Molecular Communication Under Different Signaling Waveforms and Biological Deployments', a:'<b>B. Jain</b>, D. Yadav, S. P. Singh, A. Kumar, A. K. Kushwaha', v:'Wireless Personal Communications 138', u:'https://doi.org/10.1007/s11277-024-11496-3'},
     {y:2023, c:[], t:'Secrecy Outage Probability of NOMA Network under Amplify and Forward Scheme', a:'<b>B. Jain</b>, et al.', v:'IEEE DICCT', u:'https://doi.org/10.1109/dicct56244.2023.10110247'},
     {y:2023, c:[], t:'Effect of Functionalization of Carbon Nanotubes on Mechanical Behavior of Ultra High Molecular Weight Polyethylene Matrix Composite', a:'K. Phand, <b>B. Jain</b>, D. Lahiri', v:'Springer Proceedings in Physics (AMPCO)', u:'https://doi.org/10.1007/978-981-99-1971-0_27'},
+    {y:2022, c:['ai'], t:'Grapes disease detection using transfer learning', a:'<b>B. Jain</b>, S. Periyasamy', v:'arXiv preprint', u:'https://arxiv.org/abs/2208.07647'},
     {y:2022, c:[], t:'Molecular Signaling under Different Transmitting Waveform for Applied Deployments', a:'<b>B. Jain</b>, A. Singh, A. Kumar, P. Yadav, S. P. Singh', v:'IEEE ICAC', u:'https://doi.org/10.1109/icac55051.2022.9911151'}
   ];
 
