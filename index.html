@@ -83,12 +83,27 @@
   .tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
   .tabs button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
   .lede{font-size:18px;margin:0 0 20px;max-width:70ch}
-  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:32px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:32px}
   .card{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
   .card h4{margin:0 0 6px;font-size:16px}
   .card p{margin:0;font-size:14.5px;color:var(--muted)}
   @media (max-width:760px){.cards{grid-template-columns:1fr}}
 
+  .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
+  .proj{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+  .proj .img{background:#fff;border-bottom:1px solid var(--line);height:240px;display:flex;align-items:center;justify-content:center;padding:10px}
+  .proj img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+  .proj .body{padding:16px 20px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .proj h4{margin:0;font-size:17px;line-height:1.3}
+  .proj p{margin:0;font-size:14.5px;color:var(--muted)}
+  .metrics{display:flex;flex-wrap:wrap;gap:6px}
+  .metrics span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
+  .proj .role{font-size:13.5px;color:var(--ink)}
+  .proj .role b{color:var(--muted);font-weight:600}
+  .proj .foot2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+  .proj .foot2 a{font-size:14px;font-weight:600}
+  .proj .credit{font-size:12px;color:var(--faint)}
+  @media (max-width:760px){.projects{grid-template-columns:1fr}.proj .img{height:210px}}
   .pub{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
   .pub:last-child{border-bottom:0}
   .pub .y{color:var(--faint);font-size:14px;padding-top:2px}
@@ -225,6 +240,7 @@
       <button role="tab" data-c="all" aria-selected="false">All papers</button>
     </div>
     <p class="lede" id="lede"></p>
+    <div class="projects" id="projects"></div>
     <div class="cards" id="cards"></div>
     <h3 class="sh"><span id="ptitle">Papers</span> <a href="https://scholar.google.com/citations?user=bto-dFUAAAAJ&amp;hl=en">Full list on Google Scholar →</a></h3>
     <div id="pubs"></div>
@@ -286,10 +302,23 @@
     bat: {
       name: 'Batteries',
       lede: 'Battery cells and power sources, from materials and chemistry to fabrication, testing and manufacturing.',
+      projects: [
+        {img:'mab-vs-commercial.jpg', alt:'AA-format thin-film battery cells next to a commercial AA cell, with a radar chart comparing performance against commercial primary cells',
+         t:'Thin-film battery that outperforms commercial primary cells',
+         d:'Non-toxic Mg–Ag/AgCl thin-film cell, built in both flat and AA formats, benchmarked against Maxell, Varta, Molex, Enfucell, alkaline and zinc-carbon cells.',
+         m:['~1.6 V open-circuit','~81 mWh/g','~52 mAh/g'],
+         r:'Co-author: concept, methods, validation and experiments',
+         u:'https://doi.org/10.1126/sciadv.aee2065', c:'Kaveti et al., Sci. Adv. 2026'},
+        {img:'mab-flex.jpg', alt:'Soft battery pack lighting an LED strip while being stretched, twisted and folded',
+         t:'Stretchable battery pack that keeps working when bent',
+         d:'4×4 cell array on serpentine interconnects: stays powered while stretched, twisted and folded, with finite-element models matching experiments.',
+         m:['87% fill factor','3.2 V, 50 mAh pack','<0.1% resistance change'],
+         r:'Co-author: concept, methods, validation and experiments',
+         u:'https://doi.org/10.1126/sciadv.aee2065', c:'Kaveti et al., Sci. Adv. 2026'}
+      ],
       cards: [
         ['Industry battery R&D', 'Thin-film battery work as an R&D intern at Ensurge Micropower (2026).'],
-        ['Cell manufacturing', 'Hands-on industrial battery manufacturing training at the Battery Innovation Center (2025).'],
-        ['High-impact battery papers', 'Battery-powered devices published in Science Advances (2024, 2026), plus a battery chemistries review in Materials Horizons.']
+        ['Cell manufacturing', 'Hands-on industrial battery manufacturing training at the Battery Innovation Center (2025).']
       ]
     },
     ai: {
@@ -304,8 +333,21 @@
     wear: {
       name: 'Wearables',
       lede: 'Skin-mounted sensors and self-powered wearable devices, where the power source and the electronics are designed together.',
+      projects: [
+        {img:'mab-oximeter.jpg', alt:'Wireless pulse oximeter powered by a thin-film battery, worn on a fingertip',
+         t:'Battery-powered wireless pulse oximeter',
+         d:'Bluetooth Low Energy wearable with a swappable thin-film battery that snaps on with magnets; streams SpO₂ and heart rate to a phone app.',
+         m:['~27 h runtime','658 µW system power','BLE + NFC'],
+         r:'Co-author: concept, methods, validation and experiments',
+         u:'https://doi.org/10.1126/sciadv.aee2065', c:'Kaveti et al., Sci. Adv. 2026'},
+        {img:'wped-closeup.jpg', alt:'Close-up of a ring-shaped battery and stimulation electrodes on a bandage',
+         t:'Battery-powered smart bandage',
+         d:'Flexible ring-shaped battery built into a commercial dressing delivers hours of electrical stimulation, with no electronics, for about $1 per dressing.',
+         m:['1.5 V, 0.4 mAh','2.5% capacity loss after 7 months','~$1 per unit'],
+         r:'Co-author: experimental investigation',
+         u:'https://doi.org/10.1126/sciadv.ado7538', c:'Kaveti et al., Sci. Adv. 2024'}
+      ],
       cards: [
-        ['Battery-powered wound dressing', 'Electronics-free dressing that stimulates wounds for faster closure (Science Advances, 2024).'],
         ['3D-printed tactile sensors', 'Flexible CNT-reinforced PDMS pressure sensors made by 3D printing (ECS Sensors Plus, 2024).'],
         ['Physiological sensing', 'Review of non-invasive physiological sensing technologies (Biosensors and Bioelectronics: X, 2024).']
       ]
@@ -330,12 +372,26 @@
 
   const lede = document.getElementById('lede');
   const cards = document.getElementById('cards');
+  const projects = document.getElementById('projects');
   const list = document.getElementById('pubs');
   const ptitle = document.getElementById('ptitle');
 
   function show(c) {
     const area = areas[c];
     lede.textContent = area.lede;
+    const pj = area.projects || [];
+    projects.style.display = pj.length ? '' : 'none';
+    projects.innerHTML = pj.map(p => `
+      <article class="proj">
+        <div class="img"><img src="assets/projects/${p.img}" alt="${p.alt}" loading="lazy"></div>
+        <div class="body">
+          <h4>${p.t}</h4>
+          <p>${p.d}</p>
+          <div class="metrics">${p.m.map(x => `<span>${x}</span>`).join('')}</div>
+          <div class="role"><b>My role:</b> ${p.r}</div>
+          <div class="foot2"><a href="${p.u}">Read the paper →</a><span class="credit">Figure: ${p.c}, CC BY-NC 4.0</span></div>
+        </div>
+      </article>`).join('');
     cards.style.display = area.cards.length ? '' : 'none';
     cards.innerHTML = area.cards.map(([h, p]) => `<div class="card"><h4>${h}</h4><p>${p}</p></div>`).join('');
     const items = pubs.filter(p => c === 'all' || p.c.includes(c));
