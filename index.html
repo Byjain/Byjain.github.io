@@ -98,6 +98,7 @@
   .pub .v{font-size:14px;color:var(--muted)}
   .pub .v i{color:var(--ink)}
   .badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-left:6px;background:#fff4e0;color:#9a6200}
+  .badge.oral{background:var(--accent-soft);color:var(--accent)}
 
   .na{display:grid;grid-template-columns:1fr 1fr;gap:40px}
   ul.awards{list-style:none;padding:0;margin:0}
@@ -127,7 +128,6 @@
 
   <header class="hero" id="about">
     <div>
-      <p class="kicker">Battery engineer · AI for batteries</p>
       <h1>Bhavya Jain</h1>
       <p class="role">PhD Researcher, Electrical &amp; Computer Engineering · NC State University</p>
       <p class="pitch">I build batteries from material to working device, and use AI to find better materials and make cells faster.</p>
@@ -296,7 +296,7 @@
       name: 'AI',
       lede: 'Machine learning for batteries: predicting how long a cell will last, and finding better battery materials faster.',
       cards: [
-        ['Battery life prediction', 'Foundation time-series transformers that estimate the remaining useful life of lithium-ion batteries.'],
+        ['Battery life prediction', 'Foundation time-series transformers that estimate the remaining useful life of lithium-ion batteries (KDD MILETS 2026, oral).'],
         ['AI-driven materials discovery', 'Materials Horizons (2026) review of battery chemistries and AI-driven material discovery.'],
         ['Applied deep learning', 'Transfer-learning image classifier with a pretrained CNN, plus the AI for Science Summer School at Berkeley Lab (2025).']
       ]
@@ -314,7 +314,7 @@
   };
 
   const pubs = [
-    {y:'', c:['ai','bat'], t:'Foundation Time-Series Transformers for Lithium-Ion Battery Remaining Useful Life Estimation', a:'<b>B. Jain</b>, et al.', v:'Google Scholar', u:'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bto-dFUAAAAJ&citation_for_view=bto-dFUAAAAJ:hqOjcs7Dif8C'},
+    {y:2026, c:['ai','bat'], t:'Foundation Time-Series Transformers for Lithium-Ion Battery Remaining Useful Life Estimation', a:'X. Su, <b>B. Jain</b>, A. J. Bandodkar, T. Ma', v:'KDD MILETS Workshop 2026', s:'Oral', u:'https://kdd-milets.github.io/milets2026/accepted%20papers/23Time-Series%20Transformers%20for%20Battery%20Life%20Estimation%20(4).pdf'},
     {y:2026, c:['bat','ai'], t:'Biodegradable and bioresorbable rechargeable batteries: chemistries, AI-driven material discovery, and emerging applications', a:'<b>B. Jain</b>, A. J. Bandodkar', v:'Materials Horizons', u:'https://doi.org/10.1039/d6mh01006g'},
     {y:2026, c:['bat'], t:'Safe, high-performance, moisture-activated batteries for powering next-generation Internet-of-Things devices', a:'R. Kaveti, A. Bhardwaj, P. Liu, A. B. Hashkavayi, <b>B. Jain</b>, et al., A. J. Bandodkar', v:'Science Advances', u:'https://doi.org/10.1126/sciadv.aee2065'},
     {y:2026, c:['bat','wear'], t:'Self-sustained sensors (review)', a:'', v:'Nature Reviews Electrical Engineering', s:'Under review'},
@@ -346,7 +346,7 @@
         <div>
           <div class="t">${p.u ? `<a href="${p.u}">${p.t}</a>` : p.t}</div>
           ${p.a ? `<div class="a">${p.a}</div>` : ''}
-          <div class="v"><i>${p.v}</i>${p.s ? `<span class="badge">${p.s}</span>` : ''}</div>
+          <div class="v"><i>${p.v}</i>${p.s ? `<span class="badge${p.s === 'Oral' ? ' oral' : ''}">${p.s}</span>` : ''}</div>
         </div>
       </div>`).join('');
     document.querySelectorAll('.tabs button').forEach(b => {
